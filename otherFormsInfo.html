@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles folder/loginRegstyle.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="background"></div>
+    
+    <div class="login-container">
+    <img src="images/logo.jpg" alt="Our Logo" width="200" height="200">
+      <h1 style="color: skyblue;">Welcome</h1>
+      <h2 style="color: skyblue;">Login to your Account</h2>
+     <form action="registerMC.php." method="post" target="_blank">
+
+        <label for="firstname">Enter the Person's First name</label><br>
+        <input type="text" name="username" id="username" required>
+        <br />
+        <label for="lastname">Last Name</label>
+        <input type="text" name="lastname" id="lastname" readonly>
+        <br />
+        <label for="dob">Date of Birth</label>
+        <input type="number" name="dob" id="dob" max="2020-12-31" required>
+        <br />
+        <label for="relations">What is your relationship</label>
+        <input type="text" name="relations" id="relations" required>
+         <br />
+         <label for="purpose">Describe the purpose of this account</label>
+         <textarea name="purpose" id="purpose" cols="30" rows="10" placeholder="Tell us the reason"></textarea>
+         <hr> 
+        <br>
+        <fieldset>
+            <legend style="color: greenyellow; font-family: sans-serif;"><big><b>Select the uses of this Account</b></big></legend>
+            <label style="color: skyblue;">
+                <input type="checkbox" name="uses" value="Recover">
+                Recovery Account
+            </label>
+
+            <label style="color: skyblue;">
+                <input type="checkbox" name="uses" value="Backup">
+                Backup Account
+            </label>
+
+            <label style="color: skyblue;">
+                <input type="checkbox" name="uses" value="Savings">
+                Savings Account
+            </label>
+
+            <label style="color: skyblue;">
+                <input type="checkbox" name="uses" value="Someone">
+                For Someone <i>"details ubove"</i>
+            </label>
+        </fieldset>
+        <br />
+        <br>
+        <hr>
+        <button type="submit">Submit</button>
+     </form>
+     <br />
+     <footer>@2025 Rights presereved</footer>
+     </div>
+     <script src="logReg.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+.moving{
+    color: white;
+    font-style: initial;
+
+}
+
+h1{
+    color: red;
+    font-display: block;
+    text-decoration-style: wavy;
+}
+
+.bclick{
+    background-color: red;
+    color: white;
+}
+
+
+h2{
+    color: red;
+}
+
+/* Container to hold both bubbles side-by-side */
+.bubble-container {
+  justify-content: space-between;
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap; /* so it doesn't overflow on small screens */
+}
+
+/* Bubble style already exists */
+.bubble {
+  background-color: green;
+  color: white;
+  font-family: sans-serif;
+  padding: 15px;
+  border-radius: 15px;
+  max-width: 300px;
+  box-shadow: 0 2px 5px red;
+}
+
+/* Style for the poem block */
+.poem {
+  background: none;
+  color: green;
+  font-weight: bold;
+  max-width: 400px;
+  font-family: sans-serif;
+}
+
+
+.bubble2 {
+  position: relative;
+  background: green ;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 300px;
+  margin: 10px;
+  box-shadow: 0 2px 5px red;
+  margin-left: auto;
+  font-family: sans-serif;
+  
+}
+.bubble3{
+    position: relative;
+  background: green ;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 300px;
+  margin: 10px;
+  box-shadow: 0 2px 5px red;
+  font-family: sans-serif;
+  
+}
+.imgpic{
+            background-image: url('../images/walletpic.jpg');
+            background-repeat: no-repeat;
+            background-image: cover;
+            background-attachment: scroll;
+            background-position: center;
+            background-size: 150%;
+        }
+
+
+

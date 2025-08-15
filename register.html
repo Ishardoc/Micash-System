@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles folder/loginRegstyle.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="background"></div>
+    
+    <div class="login-container">
+    <img src="images/logo.jpg" alt="Our Logo" width="200" height="200">
+      <h1 style="color: skyblue;">Welcome</h1>
+      <h2 style="color: skyblue;">Create your Account</h2>
+     <form action="registerMC.php" method="post" target="_blank">
+      <div class="form-group">
+        <div class="form-pair">
+        <label for="firstname" style="color: greenyellow;"><b>First Name:</b></label>
+        <input type="text" name="firstname" id="firstname" required>
+        </div>
+        <div class="form-pair">
+        <label for="secondname" style="color: greenyellow;"><b>Second Name:</b></label>
+        <input type="text" name="secondname" id="secondname">
+        </div>
+        </div>
+        <br />
+        <label for="surname">Surname:</label>
+        <input type="text" name="surname" id="surname" required>
+        <br>
+        <div class="form-group">
+        <div class="form-pair" >
+          <label for="country-code">Country-Code:</label>
+          <select name="country-code" id="country-code">
+          <option value=" " selected disabled style="color: green;">Select Code</option>
+          <option value="+263">Zimbabwe</option>
+          <option value="+456">South Africa</option>
+          <option value="+678">Namibia</option>
+          <option value="+246">Mozambique</option>
+          </select>
+        </div>
+        <div class="form-pair">
+          <label for="cellno">Phone Number:</label>
+          <input type="number" name="cellno" id="cellno" required>
+        </div>
+        </div>
+         <br />
+        <label for="dateofbirth" style="color: greenyellow;"><b>Date of birth:</b></label>
+        <input type="date" name="dateofbirth" id="dateofbirth" max="2020-12-31">
+         <br />
+         <label for="email"  style="color: greenyellow;"><b>Email:</b></label>
+         <input type="email" name="email" id="email" placeholder="example@gmail.com">
+          <br />
+          <div class="form-group">
+            <div class="form-pair">
+        <label for="nationality" style="color: greenyellow;"><b>Nationality:</b></label><br>
+        <input type="text" name="nationality" id="nationality" required>
+        </div>
+        <div class="form-pair">
+          <label for="country">Country</label>
+          <input type="text" name="country" id="country" required>
+        </div>
+         </div>
+         <div class="form-group">
+          <div class="form-pair">
+           <label for="acc-owner">Who is the account for?</label>
+         <select name="acc-owner" id="acc-owner">
+          <option value=" " selected disabled>Select Option</option>
+          <option value="myself">Myself</option>
+          <option value="child">My child</option>
+          <option value="spouse">My Spouse</option>
+          <option value="other">Other</option>
+          </select>
+          </div>
+         </div>
+
+
+         <div id="other-Form" name="accountfor" class="hidden-form">
+          <a href="otherFormsInfo.html" target="_blank">Go to this page to finish Up</a>
+
+         </div>
+         <br>
+         <label for="password" style="color: greenyellow;"><b>Password:</b></label><br>
+        <input type="password" name="password" id="password" required>
+        <br>
+        <label for="password" style="color: greenyellow;"><b>Confirm Password:</b></label><br>
+        <input type="password" name="password" id="password" required> 
+         <br />
+        <br>
+        <hr>
+        <button type="submit">Submit</button>
+     </form>
+     <br />
+     <footer>@2025 Rights presereved</footer>
+     </div>
+</body>
+</html>
